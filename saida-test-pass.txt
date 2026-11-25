@@ -1,0 +1,8 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  PriceApi -> src\PriceApi\bin\Debug\net10.0\PriceApi.dll
+  PriceApi.Tests -> tests\PriceApi.Tests\bin\Debug\net10.0\PriceApi.Tests.dll
+Test run for tests\PriceApi.Tests\bin\Debug\net10.0\PriceApi.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+
+Passed!  - Failed:     0, Passed:     4, Skipped:     0, Total:     4, Duration: 682 ms - PriceApi.Tests.dll (net10.0)

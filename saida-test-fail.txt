@@ -1,0 +1,16 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  PriceApi -> src\PriceApi\bin\Debug\net10.0\PriceApi.dll
+  PriceApi.Tests -> tests\PriceApi.Tests\bin\Debug\net10.0\PriceApi.Tests.dll
+Test run for tests\PriceApi.Tests\bin\Debug\net10.0\PriceApi.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+  Failed PriceTests.Comma_decimal_is_rejected_not_read_as_thousands [807 ms]
+  Error Message:
+   Assert.Equal() Failure: Values differ
+Expected: BadRequest
+Actual:   OK
+  Stack Trace:
+     at PriceTests.Comma_decimal_is_rejected_not_read_as_thousands() in tests\PriceApi.Tests\PriceTests.cs:line 36
+--- End of stack trace from previous location ---
+
+Failed!  - Failed:     1, Passed:     3, Skipped:     0, Total:     4, Duration: 878 ms - PriceApi.Tests.dll (net10.0)

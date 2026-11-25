@@ -1,0 +1,26 @@
+curl -i "http://localhost:5058/price?price=200&percent=15"
+HTTP/1.1 200 OK
+{"price":200,"percent":15,"discount":30,"finalPrice":170}
+
+curl -i "http://localhost:5058/price?price=99.90&percent=10"
+HTTP/1.1 200 OK
+{"price":99.90,"percent":10,"discount":9.99,"finalPrice":89.91}
+
+curl -i "http://localhost:5058/price?price=99,90&percent=10"
+HTTP/1.1 400 Bad Request
+{"error":"use a dot for decimals, e.g. 99.90."}
+
+curl -i "http://localhost:5058/price?price=1.234,50&percent=10"
+HTTP/1.1 400 Bad Request
+{"error":"use a dot for decimals, e.g. 99.90."}
+
+curl -i "http://localhost:5058/price?price=100&percent=110"
+HTTP/1.1 400 Bad Request
+{"error":"percent must be between 0 and 100."}
+
+curl -i "http://localhost:5058/price?price=-5&percent=10"
+HTTP/1.1 400 Bad Request
+{"error":"price must be >= 0."}
+
+curl -i "http://localhost:5058/price?price=100"
+HTTP/1.1 400 Bad Request
